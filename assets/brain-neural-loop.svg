@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="820" viewBox="0 0 1000 820" role="img" aria-labelledby="title description">
+<title id="title">Animated brain and neural activity</title>
+<desc id="description">An illustrated glowing blue human brain with animated neural signals travelling across its surface.</desc>
+<defs>
+  <radialGradient id="bg" cx=".53" cy=".47" r=".72"><stop stop-color="#132c59"/><stop offset=".58" stop-color="#06152d"/><stop offset="1" stop-color="#020914"/></radialGradient>
+  <radialGradient id="cortex" cx=".39" cy=".26" r=".84"><stop stop-color="#244f99"/><stop offset=".43" stop-color="#143365"/><stop offset=".86" stop-color="#071631"/><stop offset="1" stop-color="#040c1d"/></radialGradient>
+  <linearGradient id="edge" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#73e3ff"/><stop offset=".45" stop-color="#258dec"/><stop offset="1" stop-color="#175099"/></linearGradient>
+  <linearGradient id="signal" x1="0" x2="1"><stop stop-color="#48baff" stop-opacity=".12"/><stop offset=".55" stop-color="#99e9ff"/><stop offset=".7" stop-color="#ffd57c"/><stop offset="1" stop-color="#44aaff" stop-opacity=".1"/></linearGradient>
+  <radialGradient id="aura"><stop stop-color="#3188ff" stop-opacity=".38"/><stop offset=".52" stop-color="#215dba" stop-opacity=".09"/><stop offset="1" stop-color="#102c57" stop-opacity="0"/></radialGradient>
+  <radialGradient id="node"><stop stop-color="#fff3cb"/><stop offset=".34" stop-color="#ffd274"/><stop offset="1" stop-color="#ff914a" stop-opacity="0"/></radialGradient>
+  <filter id="blueGlow" x="-.4" y="-.4" width="1.8" height="1.8"><feGaussianBlur stdDeviation="9"/></filter>
+  <filter id="signalGlow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="5"/></filter>
+  <path id="brainShape" d="M267 528 C205 517 157 474 158 410 C127 365 145 295 190 268 C181 222 210 175 263 162 C277 122 327 106 365 123 C391 80 449 76 486 108 C534 79 596 92 625 127 C682 112 736 148 748 193 C812 199 852 258 834 316 C877 358 856 430 825 454 C827 500 785 544 740 548 C718 578 672 589 632 568 C585 599 539 589 508 562 C458 590 403 573 377 550 C332 568 289 556 267 528 Z"/>
+  <clipPath id="clip"><use href="#brainShape"/></clipPath>
+  <pattern id="micro" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M0 15 L30 15 M15 0 L15 30" stroke="#73bfff" opacity=".055" stroke-width=".8"/></pattern>
+  <style>
+    .brain{transform-origin:500px 400px;animation:breath 5s ease-in-out infinite}
+    .fold{fill:none;stroke:#4aa0f2;stroke-width:7;stroke-linecap:round;stroke-opacity:.60}
+    .innerfold{fill:none;stroke:#07152e;stroke-width:11;stroke-linecap:round;stroke-opacity:.85}
+    .signal{fill:none;stroke:url(#signal);stroke-width:3.5;stroke-linecap:round;stroke-dasharray:12 20;animation:travel 7s linear infinite}
+    .signal:nth-child(2n){animation-duration:5.5s;animation-direction:reverse}
+    .pulse{fill:url(#node);transform-box:fill-box;transform-origin:center;animation:pulse 3.4s ease-in-out infinite;opacity:.3}
+    .pulse:nth-child(2n){animation-delay:-1.4s}.pulse:nth-child(3n){animation-delay:-2.6s}
+    .halo{transform-origin:500px 410px;animation:halo 6s ease-in-out infinite}
+    @keyframes breath{0%,100%{transform:translateY(4px) scale(.989)}50%{transform:translateY(-4px) scale(1.008)}}
+    @keyframes pulse{0%,100%{opacity:.22;transform:scale(.66)}40%{opacity:.98;transform:scale(1.22)}75%{opacity:.43;transform:scale(.85)}}
+    @keyframes travel{to{stroke-dashoffset:-320}}
+    @keyframes halo{0%,100%{opacity:.58;transform:scale(.95)}50%{opacity:1;transform:scale(1.05)}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}}
+  </style>
+</defs>
+<rect width="1000" height="820" fill="url(#bg)"/>
+<g class="halo"><ellipse cx="508" cy="396" rx="460" ry="359" fill="url(#aura)"/><ellipse cx="520" cy="423" rx="370" ry="280" fill="none" stroke="#206acc" opacity=".13" stroke-width="2"/></g>
+<g class="brain">
+  <path d="M537 548 C543 589 548 613 561 658 Q570 689 582 703 Q594 713 602 691 L596 630 L588 565" fill="#082753" stroke="#389de8" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M630 512 C668 491 733 492 770 515 C805 546 788 590 751 604 C717 628 657 608 631 587 C607 558 614 530 630 512 Z" fill="#133c78" stroke="#2f95e8" stroke-width="8"/>
+  <g stroke="#61b8fc" fill="none" stroke-width="3" opacity=".53"><path d="M638 538 C681 513 730 531 756 555"/><path d="M629 558 C677 538 737 546 777 566"/><path d="M643 582 C680 561 727 581 757 588"/><path d="M666 603 C697 586 729 595 748 600"/></g>
+  <use href="#brainShape" fill="#35b3ff" opacity=".20" filter="url(#blueGlow)" stroke="#7ddcff" stroke-width="24"/>
+  <use href="#brainShape" fill="url(#cortex)" stroke="url(#edge)" stroke-width="12" stroke-linejoin="round"/>
+  <g clip-path="url(#clip)">
+    <rect x="140" y="90" width="760" height="520" fill="url(#micro)"/>
+    <g class="innerfold">
+      <path d="M269 203 C246 251 282 279 255 317 C225 349 230 388 265 410"/>
+      <path d="M329 145 C304 194 341 227 311 269 C288 301 314 321 304 358"/>
+      <path d="M385 129 C353 186 408 210 372 252 C349 282 360 331 389 346"/>
+      <path d="M450 119 C409 163 477 213 440 253 C421 288 438 311 468 341"/>
+      <path d="M511 114 C482 172 546 194 514 249 C492 286 529 309 543 336"/>
+      <path d="M582 130 C559 176 610 203 583 255 C563 291 604 314 616 341"/>
+      <path d="M653 151 C627 202 678 225 651 274 C637 296 652 328 693 338"/>
+      <path d="M730 199 C698 238 741 273 715 317 C693 358 748 372 753 407"/>
+      <path d="M204 344 C251 364 253 389 228 430 C216 465 247 492 291 480"/>
+      <path d="M309 370 C345 397 333 438 299 462 C276 488 315 520 353 519"/>
+      <path d="M398 353 C433 378 407 419 374 439 C352 471 385 511 428 505"/>
+      <path d="M480 352 C524 376 508 413 474 437 C456 475 498 513 535 496"/>
+      <path d="M565 354 C607 386 585 430 556 444 C551 479 586 525 617 514"/>
+      <path d="M641 365 C684 391 662 444 625 454 C628 497 676 526 702 505"/>
+      <path d="M730 430 C765 459 755 496 723 517"/>
+    </g>
+    <g class="fold">
+      <path d="M269 203 C246 251 282 279 255 317 C225 349 230 388 265 410"/>
+      <path d="M329 145 C304 194 341 227 311 269 C288 301 314 321 304 358"/>
+      <path d="M385 129 C353 186 408 210 372 252 C349 282 360 331 389 346"/>
+      <path d="M450 119 C409 163 477 213 440 253 C421 288 438 311 468 341"/>
+      <path d="M511 114 C482 172 546 194 514 249 C492 286 529 309 543 336"/>
+      <path d="M582 130 C559 176 610 203 583 255 C563 291 604 314 616 341"/>
+      <path d="M653 151 C627 202 678 225 651 274 C637 296 652 328 693 338"/>
+      <path d="M730 199 C698 238 741 273 715 317 C693 358 748 372 753 407"/>
+      <path d="M204 344 C251 364 253 389 228 430 C216 465 247 492 291 480"/>
+      <path d="M309 370 C345 397 333 438 299 462 C276 488 315 520 353 519"/>
+      <path d="M398 353 C433 378 407 419 374 439 C352 471 385 511 428 505"/>
+      <path d="M480 352 C524 376 508 413 474 437 C456 475 498 513 535 496"/>
+      <path d="M565 354 C607 386 585 430 556 444 C551 479 586 525 617 514"/>
+      <path d="M641 365 C684 391 662 444 625 454 C628 497 676 526 702 505"/>
+      <path d="M730 430 C765 459 755 496 723 517"/>
+    </g>
+    <g opacity=".85">
+      <path class="signal" d="M228 404 Q308 343 390 358 T574 291 T759 337"/>
+      <path class="signal" d="M298 260 Q377 293 445 269 T603 334 T756 444"/>
+      <path class="signal" d="M267 490 Q359 461 451 470 T625 437 T753 491"/>
+      <path class="signal" d="M327 166 Q370 285 455 338 T652 413 T776 409"/>
+      <path class="signal" d="M515 134 Q502 229 551 322 T666 503"/>
+    </g>
+    <g>
+      <circle class="pulse" cx="228" cy="404" r="27"/><circle class="pulse" cx="390" cy="358" r="22"/><circle class="pulse" cx="574" cy="291" r="32"/><circle class="pulse" cx="759" cy="337" r="29"/>
+      <circle class="pulse" cx="298" cy="260" r="24"/><circle class="pulse" cx="445" cy="269" r="30"/><circle class="pulse" cx="603" cy="334" r="26"/><circle class="pulse" cx="756" cy="444" r="23"/>
+      <circle class="pulse" cx="267" cy="490" r="23"/><circle class="pulse" cx="451" cy="470" r="34"/><circle class="pulse" cx="625" cy="437" r="31"/><circle class="pulse" cx="327" cy="166" r="22"/><circle class="pulse" cx="515" cy="134" r="24"/><circle class="pulse" cx="666" cy="503" r="26"/>
+    </g>
+  </g>
+  <use href="#brainShape" fill="none" stroke="#66bcff" stroke-width="3" opacity=".72"/>
+</g>
+</svg>
